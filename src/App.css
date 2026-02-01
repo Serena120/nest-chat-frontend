@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap");
+@import "tailwindcss";
+
+#root {
+  max-width: 1280px;
+}
+
+@theme {
+  /* discord colors */
+  --color-gray-1: #27272b;
+  --color-discord-bg: #121214;
+
+  --color-chat-bg: #18181c;
+
+  --color-gray-text: #94959c;
+
+  --color-sidebar-icons: #efeff0;
+  --color-sidebar-icons-bg: #1d1d1e;
+
+  --color-discord-blue: #5865f2;
+
+  --color-text-box-bg: #222327;
+
+  --font-roboto: "Roboto", sans-serif;
+  --font-merriweather: "Merriweather", serif;
+  --font-poppins: "Poppins", sans-serif;
+  --font-amiri: "Amiri", serif;
+  --font-grotesk: "Schibsted Grotesk", sans-serif;
+}
+
+.scroll-bar {
+  @apply h-full overflow-y-scroll 
+  [&::-webkit-scrollbar]:w-2
+  [&::-webkit-scrollbar-track]:rounded-full
+  [&::-webkit-scrollbar-thumb]:rounded-full
+[&::-webkit-scrollbar-track]:bg-neutral-800
+[&::-webkit-scrollbar-thumb]:bg-neutral-600;
+}
